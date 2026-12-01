@@ -1,194 +1,32 @@
-# Operational-Performance-Analytics-Dashboard
-Interactive Power BI Dashboard using SQL, Excel, Power Query and DAX.
-# 📌 Project Overview
+# Operational Performance Analytics Dashboard
 
-This project demonstrates an end-to-end **Business Intelligence workflow**, starting from raw sales data and ending with an interactive Power BI dashboard.
+A portfolio Business Intelligence project built around a sales dataset, a Power BI report, a dashboard preview image, and a collection of SQL analysis queries.
 
-The dashboard enables business users to:
+## Repository contents
+- `Sales_dataset.csv` — source sales dataset.
+- `Sales_project.sql` — SQL examples for inspecting sales, profit, regional revenue, monthly sales and product performance.
+- `Sales_project_dashboard.pbix` — Power BI report file.
+- `Dashboard.png` — exported dashboard preview.
 
-- 📈 Monitor Sales Performance
-- 💰 Track Revenue & Profit
-- 👥 Analyze Customer Growth
-- 🌍 Compare Regional Performance
-- 📦 Evaluate Product Performance
-- 📅 Analyze Monthly Trends
+## Analysis focus
+- Revenue and profit totals
+- Sales by region
+- Monthly sales trends
+- Product-level sales ranking
+- Customer and order metrics shown in the Power BI report
 
----
+## Tools
+Power BI · SQL (MySQL-style query syntax) · CSV / Excel data workflow
 
-# 🛠️ Tech Stack
+## Open the project
+1. Download or clone this repository.
+2. Open `Sales_project_dashboard.pbix` in Power BI Desktop.
+3. If refreshing the report, verify the source-file path and data types in Power Query.
+4. Review `Sales_project.sql` in a compatible MySQL environment after creating/selecting the `Sales_Project` database and loading the `sales_data` table.
 
-| Tool | Usage |
-|------|-------|
-| 📊 Power BI | Dashboard Development |
-| 🗄️ MySQL | Data Storage & SQL Analysis |
-| 📄 Excel | Raw Dataset |
-| 🔄 Power Query | Data Cleaning & Transformation |
-| 📈 DAX | KPI Calculations |
+The SQL file contains analysis queries; it does not itself create the database or load the CSV. The repository does not include a separate automated ETL pipeline, production database service, or documented DAX measure catalogue. Verify model relationships, refresh settings, and measure definitions in Power BI Desktop before presenting them as implemented features.
 
----
+## Author
+**Sharau Jagtap** · [GitHub](https://github.com/sharau09)
 
-# 📂 Project Workflow
-
-```text
-Excel Dataset
-      │
-      ▼
-Power Query
-(Data Cleaning)
-      │
-      ▼
-MySQL Database
-      │
-      ▼
-SQL Analysis
-      │
-      ▼
-Power BI
-      │
-      ▼
-DAX Measures
-      │
-      ▼
-Interactive Dashboard
-```
-
----
-
-# 📸 Dashboard Preview
-
-<p align="center">
-<img src="Dashboard.png" width="1000">
-</p>
-
----
-
-# 📊 Dashboard Highlights
-
-## KPI Cards
-
-- 💰 Total Revenue
-- 📈 Total Profit
-- 👥 Total Customers
-- 📦 Total Orders
-
----
-
-## Interactive Filters
-
-- 📅 Order Date
-- 🌍 Region
-- 📦 Category
-- 👤 Customer
-
----
-
-## Visualizations
-
-- 📈 Sales Trend
-- 🍩 Sales by Category
-- 📊 Sales by Region
-- 📦 Product Performance
-
----
-
-# 📈 Key Performance Indicators
-
-| KPI | Description |
-|------|-------------|
-| 💰 Total Revenue | Overall Revenue |
-| 📈 Total Profit | Net Profit |
-| 👥 Customers | Unique Customers |
-| 📦 Orders | Total Orders |
-| 📊 Quantity | Products Sold |
-| 📉 Profit Margin | Profit Percentage |
-
----
-
-# ✨ Features
-
-✔ Interactive Dashboard
-
-✔ Dynamic Slicers
-
-✔ Data Cleaning using Power Query
-
-✔ SQL Data Analysis
-
-✔ DAX Measures
-
-✔ KPI Cards
-
-✔ Business Insights
-
-✔ Interactive Charts
-
----
-
-# 📁 Repository Structure
-
-```text
-Operational-Performance-Analytics-Dashboard
-│
-├── Dashboard.png
-├── README.md
-├── Sales_dataset.csv
-├── Sales_project.sql
-├── Sales_project_dashboard.pbix
-```
-
----
-
-# 📚 Business Insights
-
-The dashboard helps answer questions like:
-
-- Which region generates the highest revenue?
-- Which products perform best?
-- What are the monthly sales trends?
-- Which customers contribute the most revenue?
-- Which category has the highest profit?
-- How is operational performance changing over time?
-
----
-
-# 💡 Skills Demonstrated
-
-- Data Cleaning
-- Data Transformation
-- SQL Query Writing
-- Power Query
-- DAX Measures
-- Data Visualization
-- Dashboard Design
-- Business Intelligence
-- KPI Reporting
-- Data Analytics
-
----
-
-# 🚀 Future Improvements
-
-- Forecasting
-- Drill-through Reports
-- Mobile Layout
-- AI Visuals
-- Map Visualizations
-- Row-Level Security (RLS)
-
----
-
-# 👨‍💻 Author
-
-**Sharau Jagtap**
-
-🎓 MCA Student
-
-🔗 GitHub: https://github.com/sharau09
-
----
-
-<div align="center">
-
-## ⭐ Star this repository if you found it useful!
-
-Made with ❤️ using **Power BI**
+Academic and portfolio demonstration. Validate source data and business definitions before using results for operational decisions.
